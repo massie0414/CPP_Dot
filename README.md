@@ -2,7 +2,7 @@
 
 対象が前方・後方のどちらにいるかを内積で判定する様子を、画面上で確認できるC++のサンプルプログラムです。視野角の判定と背後攻撃の判定も試せます。
 
-解説記事: [ゲームプログラミングにおける内積による前後判定とは？ Unreal Engine C++で解説](https://massie0414.com/index.php/game_production/game-programming/17115/)
+解説記事: [ゲームプログラミングにおける内積による前後判定とは？ C++で解説](https://massie0414.com/index.php/game_production/game-programming/17115/)
 
 ![プレイヤーが敵の視野に入ったときの画面](docs/screenshot-front.png)
 
@@ -11,7 +11,7 @@
 - Windows 10 / 11 (x64)
 - Visual Studio 2026（「C++ によるデスクトップ開発」ワークロード、ツールセット v145）
 
-描画にはWindows標準のWin32 APIとGDI+を使っているため、外部ライブラリは不要です。Unreal Engineも必要ありません。
+描画にはWindows標準のWin32 APIとGDI+を使っているため、外部ライブラリは不要です。
 
 ## 実行方法
 
